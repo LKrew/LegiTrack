@@ -1,0 +1,10 @@
+{
+  "name": "@legitrack/post-consumer",
+  "version": "0.1.0",
+  "main": "dist/handler.js",
+  "types": "dist/handler.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/handler.js"
+  }
+}
